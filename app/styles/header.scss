@@ -1,0 +1,531 @@
+header {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(20, 32, 55, 0.82),
+      rgba(20, 32, 55, 0.42),
+      rgba(20, 32, 55, 0.18)
+    ),
+    url("/new/banner.JPG");
+
+  min-height: 620px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+/* =========================================
+   LIVORA NAVBAR
+========================================= */
+
+header #Nav {
+  position: relative;
+  z-index: 100;
+  width: 100%;
+  padding: 10px 0;
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid rgba(39, 55, 85, 0.08);
+  box-shadow: 0 8px 30px rgba(20, 32, 55, 0.08);
+  backdrop-filter: blur(12px);
+}
+
+header #Nav .container {
+  min-height: 68px;
+}
+
+/* Main navbar wrapper */
+
+.livora-navbar {
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* =========================================
+   LOGO
+========================================= */
+
+.livora-navbar .navbar-brand {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+.livora-navbar .navbar-brand a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.livora-navbar .navbar-brand img {
+  width: 145px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.livora-navbar .navbar-brand a:hover img {
+  transform: scale(1.03);
+}
+
+/* =========================================
+   NAVIGATION LINKS
+========================================= */
+
+.livora-navbar .navbar-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex: 1;
+}
+
+.livora-navbar .navbar-links .nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px 15px;
+
+  color: $main-color;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+
+  border-radius: 8px;
+
+  transition:
+    color 0.25s ease,
+    background-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+/* Hover */
+
+.livora-navbar .navbar-links .nav-link:hover {
+  color: $sec-color;
+  background: rgba(39, 55, 85, 0.05);
+}
+
+/* Active */
+
+.livora-navbar .navbar-links .nav-link.active {
+  color: $sec-color;
+  background: rgba(39, 55, 85, 0.07);
+}
+
+/* Small line under active link */
+
+.livora-navbar .navbar-links .nav-link.active::after {
+  content: "";
+
+  position: absolute;
+  left: 15px;
+  right: 15px;
+  bottom: 4px;
+
+  height: 2px;
+
+  background: $sec-color;
+  border-radius: 10px;
+}
+
+/* =========================================
+   RIGHT ACTIONS
+========================================= */
+
+.livora-navbar .navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+/* CTA */
+
+.livora-navbar .navbar-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  min-width: 125px;
+
+  padding: 11px 18px;
+
+  border-radius: 8px;
+
+  background: $main-color;
+  color: white;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    background-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.livora-navbar .navbar-cta span {
+  font-size: 18px;
+  line-height: 1;
+  transition: transform 0.25s ease;
+}
+
+.livora-navbar .navbar-cta:hover {
+  background: $sec-color;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(20, 32, 55, 0.15);
+}
+
+.livora-navbar .navbar-cta:hover span {
+  transform: translateX(3px);
+}
+
+/* Mobile menu */
+
+.livora-navbar .mobile-menu {
+  display: none;
+}
+
+/* =========================================
+   OFFCANVAS / MOBILE MENU
+========================================= */
+
+.offcanvas-title {
+  font-size: 25px;
+  font-weight: 800;
+  color: $main-color;
+}
+
+.offcanvas-body {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.offcanvas-body a {
+  color: $main-color;
+  font-weight: 600;
+  font-size: 20px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  display: block;
+}
+
+.offcanvas-body a:hover {
+  color: $sec-color;
+}
+
+.offcanvas-body .active {
+  color: $sec-color !important;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+header .custom-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+
+  min-height: 542px;
+  padding: 50px;
+  gap: 20px;
+
+  position: relative;
+}
+
+header .custom-header .hero-content {
+  max-width: 760px;
+}
+
+header .custom-header .hero-label {
+  display: inline-block;
+
+  color: $sec-color;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+header .custom-header h1 {
+  font-size: 50px;
+  color: white;
+  font-weight: 800;
+
+  max-width: 700px;
+
+  line-height: 1.2;
+  margin: 0;
+
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.18);
+}
+
+header .custom-header p {
+  color: rgba(255, 255, 255, 0.94);
+
+  max-width: 620px;
+
+  font-size: 19px;
+  line-height: 1.8;
+
+  margin: 18px 0 0;
+}
+
+header .custom-header .hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  margin-top: 24px;
+}
+
+header .custom-header .hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 150px;
+
+  padding: 12px 24px;
+
+  border-radius: 6px;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition: all 0.25s ease;
+}
+
+header .custom-header .primary-btn {
+  background-color: $sec-color;
+  color: white;
+  border: 1px solid $sec-color;
+}
+
+header .custom-header .primary-btn:hover {
+  background-color: #ffffff;
+  color: $main-color;
+  border-color: #ffffff;
+  transform: translateY(-2px);
+}
+
+header .custom-header .secondary-btn {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+header .custom-header .secondary-btn:hover {
+  background-color: white;
+  color: $main-color;
+  border-color: white;
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   HERO SOCIAL LINKS
+========================================= */
+
+header .custom-header .social-links {
+  position: absolute;
+
+  right: 28px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  flex-direction: column;
+
+  gap: 25px;
+}
+
+header .custom-header .social-links .icon {
+  font-size: 24px;
+}
+
+header .custom-header .social-links a {
+  color: white;
+  transition: all 0.25s ease;
+}
+
+header .custom-header .social-links a:hover {
+  color: $sec-color;
+  transform: translateX(-3px);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+  .livora-navbar .navbar-links {
+    gap: 2px;
+  }
+
+  .livora-navbar .navbar-links .nav-link {
+    padding: 9px 10px;
+    font-size: 14px;
+  }
+
+  .livora-navbar .navbar-cta {
+    min-width: 110px;
+    padding: 10px 14px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 992px) {
+  header {
+    min-height: 550px;
+  }
+
+  header #Nav {
+    padding: 8px 0;
+  }
+
+  header #Nav .container {
+    min-height: 62px;
+  }
+
+  .livora-navbar {
+    min-height: 62px;
+  }
+
+  .livora-navbar .navbar-brand img {
+    width: 125px;
+  }
+
+  .livora-navbar .navbar-links {
+    display: none;
+  }
+
+  .livora-navbar .navbar-cta {
+    display: none;
+  }
+
+  .livora-navbar .mobile-menu {
+    display: block;
+  }
+
+  header .custom-header {
+    align-items: center;
+    text-align: center;
+
+    padding: 30px 20px;
+
+    min-height: 475px;
+  }
+
+  header .custom-header .hero-content {
+    max-width: 700px;
+  }
+
+  header .custom-header h1 {
+    font-size: 36px;
+  }
+
+  header .custom-header p {
+    font-size: 18px;
+    max-width: 90%;
+
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  header .custom-header .hero-actions {
+    justify-content: center;
+  }
+
+  header .custom-header .social-links {
+    right: unset;
+    top: unset;
+    bottom: 25px;
+
+    transform: none;
+
+    flex-direction: row;
+    gap: 25px;
+  }
+
+  header .custom-header .social-links .icon {
+    font-size: 20px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  header {
+    min-height: 500px;
+  }
+
+  header #Nav .navbar-brand img {
+    width: 110px;
+  }
+
+  header .custom-header {
+    min-height: 425px;
+    padding: 25px 15px;
+  }
+
+  header .custom-header .hero-label {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+  }
+
+  header .custom-header h1 {
+    font-size: 28px;
+  }
+
+  header .custom-header p {
+    font-size: 15px;
+    max-width: 100%;
+  }
+
+  header .custom-header .hero-actions {
+    flex-direction: column;
+
+    width: 100%;
+
+    gap: 10px;
+
+    margin-top: 18px;
+  }
+
+  header .custom-header .hero-btn {
+    width: 100%;
+    max-width: 260px;
+  }
+
+  header .custom-header .social-links {
+    bottom: 20px;
+    gap: 20px;
+  }
+}
